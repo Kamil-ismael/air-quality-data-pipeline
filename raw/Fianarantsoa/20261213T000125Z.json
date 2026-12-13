@@ -1,0 +1,53 @@
+{
+  "latitude": -21.5,
+  "longitude": 47.100006,
+  "generationtime_ms": 0.2434253692626953,
+  "utc_offset_seconds": 10800,
+  "timezone": "Indian/Antananarivo",
+  "timezone_abbreviation": "GMT+3",
+  "elevation": 1128.0,
+  "hourly_units": {
+    "time": "iso8601",
+    "pm10": "μg/m³",
+    "pm2_5": "μg/m³",
+    "carbon_monoxide": "μg/m³",
+    "nitrogen_dioxide": "μg/m³",
+    "sulphur_dioxide": "μg/m³",
+    "ozone": "μg/m³",
+    "us_aqi": "USAQI"
+  },
+  "hourly": {
+    "time": [
+      "2026-12-13T02:00",
+      "2026-12-13T03:00"
+    ],
+    "pm10": [
+      11.4,
+      10.8
+    ],
+    "pm2_5": [
+      11.2,
+      10.6
+    ],
+    "carbon_monoxide": [
+      148.0,
+      131.0
+    ],
+    "nitrogen_dioxide": [
+      7.9,
+      7.4
+    ],
+    "sulphur_dioxide": [
+      0.6,
+      0.5
+    ],
+    "ozone": [
+      11.0,
+      10.0
+    ],
+    "us_aqi": [
+      23,
+      26
+    ]
+  }
+}
